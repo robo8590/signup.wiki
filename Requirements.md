@@ -1,4 +1,3 @@
-# The requirements
 ## User stories
 1. UC1: As a guest user, I want to create my account so that I can login to the system.
 1. UC2: As a user, I want the application supports the dark and light style so that I can choose the better one for my eye.
