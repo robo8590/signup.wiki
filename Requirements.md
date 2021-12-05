@@ -149,6 +149,21 @@
 **I want** the application supports the dark and light style\
 **so that** I can choose the better one for my eye.
 
+#### US2-S1 - Scenario 1: Light mode.
+**Given** I set up the appearance setting to light mode\
+**when** I open the application\
+**then** it should show the light theme.
+
+#### US2-S2 - Scenario 2: Dark mode.
+**Given** I set up the appearance setting to dark mode\
+**when** I open the application\
+**then** it should show the dark theme.
+
+#### US2-S3 - Scenario 3: Set Light/Dark automatically
+**Given** I set up the appearance setting to automatic\
+**when** I open the application\
+**then** it should show the light or dark theme base on the current mode.
+
 ## US3 - User story 3: Localization
 
 **As** a user, \
