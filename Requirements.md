@@ -143,6 +143,12 @@
 **then** the confirmation view should be showed\
 **and** the loading indicator is hiding.
 
+#### US1-S17 - Scenario 17: The device is offline.
+**Given** The device is offline (no internet connection)\
+**and** I am at the last step sign up wizard\
+**when** I tap to submit button\
+**then** the app shows the error alert with the message "Please check your network condition and try again"
+
 ## US2 - User story 2: Light And Dark Mode
 
 **As** a user,\
