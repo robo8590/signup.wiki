@@ -170,6 +170,16 @@
 **I want** the application supports my preferred language \
 **so that** I can use it easier.
 
+#### US3-S1 - Scenario 1: Preferred language is English.
+**Given** I set up the language setting to English\
+**when** I open the application\
+**then** it should show content in English.
+
+#### US3-S2 - Scenario 2: Preferred language is Vietnamese.
+**Given** I set up the language setting to Vietnamese\
+**when** I open the application\
+**then** it should show content in Vietnamese.
+
 ## US4 - User story 4: Automation testing
 
 **As** the project manager, \
