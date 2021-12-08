@@ -72,7 +72,7 @@
 **and** the password field was focused on\
 **and** the keyboard was presented\
 **when** I enter an invalid password\
-**then** the error message "The password must have at least 6 characters and less than 200 characters and contains at least 1 lowercase, 1 uppercase and 1 special character" is showed\
+**then** the error message "The password must have at least 6 characters and less than or equal 200 characters and contains at least 1 lowercase, 1 uppercase and 1 special character" is showed\
 **and** the next button are still disabled.
 
 #### US1-S9 - Scenario 9: The password is valid.
